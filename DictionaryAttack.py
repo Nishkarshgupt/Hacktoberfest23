@@ -1,3 +1,4 @@
+import utils.session
 import hashlib
 
 def dictionary_attack(password_hash):
